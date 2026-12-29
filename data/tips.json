@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T12:19:39-07:00",
-  "generated_at_human": "Sunday, December 27, 2026 at 12:19 PM PT",
+  "generated_at": "2026-12-28T17:00:12-07:00",
+  "generated_at_human": "Monday, December 28, 2026 at 5:00 PM PT",
   "next_refresh_human": "Tomorrow at 8:00 AM PT",
   "sources_polled": [
     {
@@ -11,9 +11,9 @@
     },
     {
       "name": "Hacker News",
-      "endpoint": "hn.algolia.com/api/v1/search",
-      "status": "ok",
-      "items": 9
+      "endpoint": "hn.algolia.com",
+      "status": "error: The read operation timed out",
+      "items": 0
     },
     {
       "name": "Reddit (r/ClaudeAI)",
@@ -339,85 +339,85 @@
   "trending_repos": [
     {
       "name": "affaan-m/ECC",
-      "stars": 330306,
+      "stars": 331049,
       "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "url": "https://github.com/affaan-m/ECC"
     },
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 173739,
+      "stars": 174784,
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     {
       "name": "Graphify-Labs/graphify",
-      "stars": 165530,
+      "stars": 166006,
       "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "url": "https://github.com/Graphify-Labs/graphify"
     },
     {
       "name": "farion1231/cc-switch",
-      "stars": 164433,
+      "stars": 164702,
       "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "url": "https://github.com/farion1231/cc-switch"
     },
     {
       "name": "anthropics/claude-code",
-      "stars": 160670,
+      "stars": 160819,
       "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "url": "https://github.com/anthropics/claude-code"
     },
     {
       "name": "garrytan/gstack",
-      "stars": 146050,
+      "stars": 146222,
       "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "url": "https://github.com/garrytan/gstack"
     },
     {
       "name": "Leonxlnx/taste-skill",
-      "stars": 134172,
+      "stars": 134609,
       "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "url": "https://github.com/Leonxlnx/taste-skill"
     },
     {
       "name": "JuliusBrussee/caveman",
-      "stars": 129033,
+      "stars": 129236,
       "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "url": "https://github.com/JuliusBrussee/caveman"
     },
     {
       "name": "addyosmani/agent-skills",
-      "stars": 126991,
+      "stars": 127191,
       "desc": "Production-grade engineering skills for AI coding agents.",
       "url": "https://github.com/addyosmani/agent-skills"
     },
     {
       "name": "tt-a1i/archify",
-      "stars": 114619,
+      "stars": 115002,
       "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "url": "https://github.com/tt-a1i/archify"
     },
     {
       "name": "rtk-ai/rtk",
-      "stars": 91360,
+      "stars": 91533,
       "desc": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
       "url": "https://github.com/rtk-ai/rtk"
     },
     {
       "name": "ruvnet/ruflo",
-      "stars": 85423,
+      "stars": 85549,
       "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "url": "https://github.com/ruvnet/ruflo"
     },
     {
       "name": "blader/humanizer",
-      "stars": 84943,
+      "stars": 85395,
       "desc": "Agent skill that removes signs of AI-generated writing from text",
       "url": "https://github.com/blader/humanizer"
     },
     {
       "name": "ComposioHQ/awesome-claude-skills",
-      "stars": 82335,
+      "stars": 82425,
       "desc": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "url": "https://github.com/ComposioHQ/awesome-claude-skills"
     }
